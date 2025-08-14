@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "798878288431",
+    "project_id": "employee-mangement-351d6",
+    "storage_bucket": "employee-mangement-351d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798878288431:android:03a09dc6f15b736d8cd4da",
+        "android_client_info": {
+          "package_name": "com.emplyee_mangement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtc8I_wwAn26rNWLKvas5Kk5uNo0DSugY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
